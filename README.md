@@ -19,9 +19,9 @@ named. Each picture carries an "Illustration" tag and alt text saying it is AI-g
 The info button at the bottom right of the map holds the language switch, what is on screen and
 where it comes from, and **Built with Unmap**: the services and SDK calls behind the page.
 
-**Walks are in Canada.** The search follows the map, so over a US metro it finds US places, but
-Unmap's US routing is car only: a walk with an end in the US is `422 outside_coverage`, and the
-places along a walk are Canadian.
+**Places along a walk are in Canada.** The search follows the map, so over a US metro it finds US
+places, and Unmap's US routing covers walking inside one metro, but the places along a walk are
+Canadian.
 
 ## The key it needs
 

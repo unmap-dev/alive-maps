@@ -41,7 +41,7 @@ publish a database derived from it, it has to be under the ODbL too.
 - **Coverage follows OpenStreetMap.** Where places are sparsely mapped, street life and landmarks
   score low.
 - **Canada only.** Walking routes, map matching and the places along a walk cover Canada; Unmap's
-  US routing is car only.
+  US routing covers car, bike and walking inside one metro, but not these places.
 
 Gaps are shown as gaps: when places are unavailable the panel says the ranking uses parks, water
 and streets away from traffic only; when the scoring tiles cannot be read it says parks, water and
