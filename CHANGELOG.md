@@ -1,5 +1,13 @@
 # @unmap/app-alive-maps
 
+## 0.0.19
+
+### Patch Changes
+
+- @unmap/sdk@0.41.0
+- @unmap/maps@0.41.0
+- @unmap/geocoding@0.41.0
+
 ## 0.0.18
 
 ### Patch Changes
